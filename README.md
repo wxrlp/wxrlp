@@ -3,7 +3,7 @@
 I build random software projects. I'm particularly into game development
 and training machine-learning models to do useful tasks. 
 
-## 🎓 Featured project · The Last Deadline
+## Featured project · The Last Deadline
 
 A game that my friends and I developed is now out on Steam! 
 
