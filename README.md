@@ -1,7 +1,7 @@
 # Hey, I’m Adin 👋
 
 I build random software projects. I'm particularly into game development
-and training machine-learning models to do useful tasks. 
+and hackathons, check my pinned repos for some cool stuff I've built!
 
 ## Featured project · The Last Deadline
 
